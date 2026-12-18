@@ -6,12 +6,15 @@
 
 **Official price data. Supplementary market signals. Honest labels. One clear view of India's housing market.**
 
+[![Live site](https://img.shields.io/badge/live-bhuvan--q03koh.freebuff.site-176b50.svg)](https://bhuvan-q03koh.freebuff.site)
 [![MIT License](https://img.shields.io/badge/license-MIT-176b50.svg)](LICENSE)
-[![Next.js 15](https://img.shields.io/badge/Next.js-15-171917.svg)](https://nextjs.org/)
+[![Next.js 16](https://img.shields.io/badge/Next.js-16-171917.svg)](https://nextjs.org/)
 [![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178c6.svg)](https://www.typescriptlang.org/)
 [![Data labels](https://img.shields.io/badge/data-official%20%C2%B7%20supplementary%20%C2%B7%20demo-176b50.svg)](#data-labels-and-sources)
 
 **Release 1.0 · December 2026**
+
+**[Open BHUVAN live →](https://bhuvan-q03koh.freebuff.site)**
 
 [The platform](#the-platform) · [Data labels](#data-labels-and-sources) · [Quick start](#quick-start) · [Pipeline](#data-pipeline) · [License](#license)
 
@@ -33,13 +36,14 @@ The result is a fast, self-contained web application for analysts, journalists, 
 
 | | |
 | --- | --- |
+| **Live site** | [bhuvan-q03koh.freebuff.site](https://bhuvan-q03koh.freebuff.site) |
 | **Release** | 1.0.0 |
 | **Data snapshot** | 17 December 2026 |
 | **Coverage** | 36 states and union territories · 737 districts · 51 city profiles |
 | **Official sources** | RBI HPI and press releases, NHB RESIDEX |
 | **Supplementary sources** | Magicbricks Rental Index, BIS property prices, Measure of India, open boundaries |
 | **Demonstration layer** | Synthetic values, tagged `demo`, never shown as official |
-| **Stack** | Next.js 15 · React 19 · TypeScript · Tailwind CSS · Recharts · MapLibre GL JS |
+| **Stack** | Next.js 16 · React 19 · TypeScript · Tailwind CSS · Recharts · MapLibre GL JS |
 | **License** | MIT |
 
 ### Release highlights
@@ -211,9 +215,11 @@ BHUVAN does not carry a lagging series forward and call it current. Dates are sh
 
 ## Quick start
 
+The hosted production site is at [bhuvan-q03koh.freebuff.site](https://bhuvan-q03koh.freebuff.site). To run BHUVAN on your own machine, follow the steps below.
+
 ### Requirements
 
-- Node.js 18.18 or newer and npm (Node.js 20 LTS or newer is recommended)
+- Node.js 20.9 or newer and npm
 - Python 3.10 or newer for the data pipeline (standard library only, no pip packages)
 - An internet connection for map tiles and for the first pipeline run
 

@@ -32,3 +32,6 @@ __pycache__/
 # large raw boundary inputs (districts are downloaded by pipeline/build.py)
 /pipeline/raw/districts/
 /pipeline/raw/india-districts-2011.geojson
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/
