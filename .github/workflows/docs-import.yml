@@ -1,0 +1,28 @@
+name: docs-import
+
+on:
+  push:
+    paths:
+      - ".github/workflows/docs-import.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  import-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and commit documentation bundle
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -o /tmp/page.html "https://tmpfiles.org/w2A8GL4zV8IL/bhuvan-docs.tar.gz"
+          url=$(grep -oE 'https://tmpfiles\.org/dl/[^"<> ]*bhuvan-docs\.tar\.gz' /tmp/page.html | head -n 1)
+          test -n "$url"
+          curl -fsSL --retry 3 -o /tmp/bhuvan-docs.tar.gz "$url"
+          tar -xzf /tmp/bhuvan-docs.tar.gz -C .
+          git config user.name "github-actions[bot]"
+          git config user.email "418982232+github-actions[bot]@users.noreply.github.com"
+          git add README.md LICENSE package.json docs/media
+          git commit -m "docs: launch README with product images and MIT license"
+          git push
